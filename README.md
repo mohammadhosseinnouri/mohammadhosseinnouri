@@ -1,16 +1,30 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**zapzocket/zapzocket** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I’m Mohammad Hossein Nouri 👋
 
-Here are some ideas to get you started:
+### Beginner developer · curious learner
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Learning one step at a time.*
+
+</div>
+
+---
+
+### 🌱 About me
+
+I’m at the beginning of my software journey, exploring how applications work and learning with the help of AI. I enjoy discovering new tools, asking questions, and gradually building my understanding.
+
+### 🔎 What I’m exploring
+
+- Web applications and how their parts fit together
+- Python, TypeScript, and the basics of development
+- Git, Linux, and practical tools
+- Using AI as a learning and development assistant
+
+### ✨ A note on this profile
+
+Some repositories are forks of other developers’ work and remain credited to their original authors. I’m here to learn, experiment, and improve over time.
+
+---
+
+<div align="center"><sub>Curiosity today. Progress tomorrow. 💙</sub></div>
