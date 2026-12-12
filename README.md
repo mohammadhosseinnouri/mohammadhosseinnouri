@@ -40,7 +40,7 @@ A Persian-language appointment booking application for a single barbershop. This
 
 My contribution graph and public activity are available below on this profile. They reflect GitHub activity and are not a measure of experience or expertise.
 
-[View contribution activity](https://github.com/mohammadhosseinnouri#contribution-activity)
+[View contribution activity](https://github.com/mohammadhosseinnouri#js-contribution-activity-description)
 
 <br>
 
